@@ -3247,6 +3247,156 @@ html {
   }
 }
 
+
+/*poto scrool*/
+.sc-section {
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 15px;
+    box-sizing: border-box;
+}
+
+.sc-header {
+    text-align: center;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+.sc-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #ea580c;
+    background-color: #fff7ed;
+    border: 1px solid #fdba74;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+.sc-title {
+    margin: 0;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1.4;
+}
+
+.sc-divider {
+    width: 75px;
+    height: 4px;
+    margin: 12px auto 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #f97316, #eab308);
+}
+
+.sc-slider-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.sc-comments-container {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    width: 100%;
+    gap: 20px;
+    padding: 15px 5px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.sc-comments-container::-webkit-scrollbar {
+    display: none;
+}
+
+.sc-comment-card {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 2px solid #f59e0b; /* Gold border */
+    box-shadow: 0 10px 25px rgba(249, 115, 22, 0.12); /* Soft orange-gold shadow */
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.sc-comment-card img {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+}
+
+.sc-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ffffff;
+    color: #ea580c; /* Orange arrow */
+    border: 2px solid #eab308; /* Gold border */
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(234, 179, 8, 0.25);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.sc-nav-btn:hover {
+    background: linear-gradient(135deg, #f97316, #eab308);
+    color: #ffffff;
+    transform: translateY(-50%) scale(1.08);
+}
+
+.sc-prev-btn {
+    left: -15px;
+}
+
+.sc-next-btn {
+    right: -15px;
+}
+
+.sc-counter {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #9a3412;
+    background-color: #fffbeb;
+    border: 1px solid #facc15;
+    padding: 6px 18px;
+    border-radius: 999px;
+}
+
+@media (max-width: 600px) {
+    .sc-title {
+        font-size: 1.35rem;
+    }
+    .sc-prev-btn { left: 5px; }
+    .sc-next-btn { right: 5px; }
+}
+
+
+
   </style>
 </head>
 <body>
@@ -3299,7 +3449,7 @@ html {
       <!-- Left Column: Teacher Image -->
       <div class="ats-image-box scroll-anim fade-up">
         <div class="ats-img-wrapper">
-          <img src="t1.jpg" alt="Sahan Ekanayake Sir - Science Tutor" class="ats-img">
+          <img src="t1.JPG" alt="Nadeeshan Sir" class="ats-img">
         </div>
         <div class="ats-experience-badge scroll-anim fade-up">
           <span>10+ Years</span>
@@ -3312,7 +3462,7 @@ html {
         <span class="ats-badge scroll-anim fade-up">About Us</span>
         <h2 class="scroll-anim fade-up" style="font-size: 20px;">Nadeeshan Jayasuriya</h2>
         <p class="ats-qual scroll-anim fade-up">Chemistry  Degree</p>
-        <p class="ats-brand scroll-anim fade-up">Kingdom of CHEMISTRY</p>
+        <p class="ats-brand scroll-anim fade-up">කැම්පස් තාලෙට CHEMISTRY</p>
 
         <p class="ats-bio scroll-anim fade-up">
           කුරුණෑගල මලියදේව විද්‍යාලයෙන් උසස්පෙල හදාරා 🅰️🅰️🅱️ සාමාර්තයක් සහිතව පේරාදෙණිය විශ්ව විද්‍යාලය තුල රසායන විද්‍යාව හා භෞතික විද්‍යාව වැඩිදුර හදාරා ඇති මෙම ගුරුවරයා භෞතිකව 
@@ -3669,69 +3819,119 @@ html {
 
 
 
-
-
-<section id="ug-class-flyers" class="ug-flyer-section">
-  <div class="ug-flyer-container">
-    <div class="ug-flyer-header scroll-anim fade-up">
-      <span class="ug-flyer-badge">STUDENT COMMENT</span>
-      <h2 class="ug-flyer-title">පන්තිය පිලිබද සිසුන්ගේ අදහස්</h2>
-      <!-- <p class="ug-flyer-subtitle">Swipe sideways or use arrows to view all class flyers</p> -->
+<section class="sc-section">
+    <div class="sc-header">
+        <span class="sc-badge">STUDENT REVIEWS</span>
+        <h2 class="sc-title">අපෙන් ඉගෙන ගත්ත ළමයින්ගේ අදහස්</h2>
+        <div class="sc-divider"></div>
     </div>
 
-    <div class="ug-flyer-wrapper scroll-anim fade-up">
-      <!-- Navigation Arrows (Desktop) -->
-      <button class="ug-flyer-nav ug-flyer-prev" aria-label="Previous Flyer">❮</button>
-      <button class="ug-flyer-nav ug-flyer-next" aria-label="Next Flyer">❯</button>
+    <div class="sc-slider-wrapper">
+        <button type="button" class="sc-nav-btn sc-prev-btn" onclick="scScrollSlider(-1)" aria-label="Previous">❮</button>
 
-      <!-- Horizontal Scroll Track -->
-      <div class="ug-flyer-track" id="ugFlyerTrack">
-        <!-- Flyer 1 -->
-        <div class="ug-flyer-card">
-          <div class="ug-flyer-img-box">
-            <img src="1.jpg" alt="Class Flyer 1" loading="lazy" />
-          </div>
+        <div class="sc-comments-container" id="sc-slider">
+            <!-- ඔයාට ඕන තරම් Photos මෙතනට දාන්න -->
+            <div class="sc-comment-card">
+                <img src="r1.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r2.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r3.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r4.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r5.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r6.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r7.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r8.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r9.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r10.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r11.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r12.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r13.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r14.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r15.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r16.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r17.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r18.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r19.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r20.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r21.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r22.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r23.jpg" alt="Student Comment">
+            </div>
+
+            <div class="sc-comment-card">
+                <img src="r24.jpg" alt="Student Comment">
+            </div>
         </div>
 
-        <!-- Flyer 2 -->
-        <div class="ug-flyer-card">
-          <div class="ug-flyer-img-box">
-            <img src="2.jpg" alt="Class Flyer 2" loading="lazy" />
-          </div>
-        </div>
-
-        <!-- Flyer 3 -->
-        <div class="ug-flyer-card">
-          <div class="ug-flyer-img-box">
-            <img src="3.jpg" alt="Class Flyer 3" loading="lazy" />
-          </div>
-        </div>
-
-        <!-- Flyer 4 -->
-        <div class="ug-flyer-card">
-          <div class="ug-flyer-img-box">
-            <img src="4.jpg" alt="Class Flyer 4" loading="lazy" />
-          </div>
-        </div>
-
-        <!-- Flyer 5 -->
-        <div class="ug-flyer-card">
-          <div class="ug-flyer-img-box">
-            <img src="5.jpg" alt="Class Flyer 5" loading="lazy" />
-          </div>
-        </div>
-      </div>
-
-      <!-- Pagination Dots -->
-      <div class="ug-flyer-dots" id="ugFlyerDots">
-        <button class="ug-flyer-dot active" data-index="0" aria-label="Slide 1"></button>
-        <button class="ug-flyer-dot" data-index="1" aria-label="Slide 2"></button>
-        <button class="ug-flyer-dot" data-index="2" aria-label="Slide 3"></button>
-        <button class="ug-flyer-dot" data-index="3" aria-label="Slide 4"></button>
-        <button class="ug-flyer-dot" data-index="4" aria-label="Slide 5"></button>
-      </div>
+        <button type="button" class="sc-nav-btn sc-next-btn" onclick="scScrollSlider(1)" aria-label="Next">❯</button>
     </div>
-  </div>
+
+    <div class="sc-counter" id="sc-photo-counter">1 / 20</div>
 </section>
 
 
@@ -3846,7 +4046,7 @@ html {
     
     <!-- Footer Info -->
     <div class="footer-info scroll-anim fade-up">
-      <h3>Kingdom of Chemistry</h3>
+      <h3>කැම්පස් තාලෙට CHEMISTRY</h3>
       <p>Nadeeshan Jayasuriya | A/L  Chemistry</p>
     </div>
     
@@ -4032,7 +4232,7 @@ function sendToWhatsApp(event) {
                   ` *ශ්‍රේණිය:* ${studentGrade}%0a` +
                   ` *ක්‍රමය:* ${attendanceMode}%0a` +
                   `----------------------------------%0a` +
-                  `Kingdom of Chemistry - Nadeeshan Jayasuriya Sir`;
+                  `කැම්පස් තාලෙට CHEMISTRY - Nadeeshan Jayasuriya Sir`;
 
   // WhatsApp URL එක සාදා එය විවෘත කිරීම
   const whatsappURL = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${message}`;
@@ -4185,6 +4385,46 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+
+//poto scrool
+const scSlider = document.getElementById('sc-slider');
+const scCounter = document.getElementById('sc-photo-counter');
+
+function scUpdateCounter() {
+    if (!scSlider || !scCounter) return;
+
+    const cards = scSlider.querySelectorAll('.sc-comment-card');
+    const totalPhotos = cards.length;
+
+    if (totalPhotos === 0) {
+        scCounter.textContent = "0 / 0";
+        return;
+    }
+
+    const cardWidth = cards[0].offsetWidth + 20;
+    const currentIndex = Math.round(scSlider.scrollLeft / cardWidth) + 1;
+
+    scCounter.textContent = `${currentIndex} / ${totalPhotos}`;
+}
+
+function scScrollSlider(direction) {
+    if (!scSlider) return;
+    const firstCard = scSlider.querySelector('.sc-comment-card');
+    if (!firstCard) return;
+
+    const cardWidth = firstCard.offsetWidth + 20;
+    scSlider.scrollBy({
+        left: direction * cardWidth,
+        behavior: 'smooth'
+    });
+}
+
+if (scSlider) {
+    scSlider.addEventListener('scroll', scUpdateCounter);
+    window.addEventListener('load', scUpdateCounter);
+    window.addEventListener('resize', scUpdateCounter);
+}
 
 
 
